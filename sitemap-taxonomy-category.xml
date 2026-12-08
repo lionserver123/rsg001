@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://lionserver123.github.io/rsg001/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://lionserver123.github.io/rsg002/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/legend-of-lu-bu.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/legend-of-lu-bu.html</loc>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news.html</loc>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/gods-of-war.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/gods-of-war.html</loc>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/power-of-thor.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/power-of-thor.html</loc>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/power-of-thor2.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/power-of-thor2.html</loc>
 	</url>
 </urlset>

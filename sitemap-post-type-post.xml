@@ -1,436 +1,436 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://lionserver123.github.io/rsg001/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://lionserver123.github.io/rsg002/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/rich-or-die.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/rich-or-die.html</loc>
 		<lastmod>2026-12-06T21:38:33+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/12/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-27.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/12/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-27.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/12/slot-img-slider-1-5.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/12/slot-img-slider-1-5.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/empress-wu-zetian.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/empress-wu-zetian.html</loc>
 		<lastmod>2026-11-15T21:19:00+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-19.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-19.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/slot-img-slider-3-3.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/slot-img-slider-3-3.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/fishing-game-beginner.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/fishing-game-beginner.html</loc>
 		<lastmod>2026-11-15T20:48:57+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-18.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-18.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-15.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-15.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/captain-hook.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/captain-hook.html</loc>
 		<lastmod>2026-11-15T17:12:06+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-17.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-17.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/slot-img-slider-3-2.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/slot-img-slider-3-2.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/beginner-terms.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/beginner-terms.html</loc>
 		<lastmod>2026-11-08T22:11:06+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-13.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-13.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-14.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-14.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/golden-rooster.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/golden-rooster.html</loc>
 		<lastmod>2026-11-08T21:44:07+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-12.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-12.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/pharaoh-slot.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/pharaoh-slot.html</loc>
 		<lastmod>2026-11-08T21:31:50+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-11.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-11.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/legend-of-lu-bu/fuwa-fishing.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/legend-of-lu-bu/fuwa-fishing.html</loc>
 		<lastmod>2026-11-01T16:21:16+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-3.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-3.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/fish-img-slider-1.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/fish-img-slider-1.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/fortune-caishen.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/fortune-caishen.html</loc>
 		<lastmod>2026-11-01T16:11:26+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/11/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/rsg-hot-slots-games.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/rsg-hot-slots-games.html</loc>
 		<lastmod>2026-10-25T00:31:01+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-25T001941.491.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-25T001941.491.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/08/TD_ICON_BANNER-02.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/08/TD_ICON_BANNER-02.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/slot-RoyalGanesha-rsg-overview-banner-desktop-zh-TW.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/slot-RoyalGanesha-rsg-overview-banner-desktop-zh-TW.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/08/Bounty-Hunter_tw.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/08/Bounty-Hunter_tw.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/slot-img-slider-3-1.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/slot-img-slider-3-1.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/gods-of-war/rsg-thor-vs-set-slot.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/gods-of-war/rsg-thor-vs-set-slot.html</loc>
 		<lastmod>2026-10-31T23:15:18+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/Gods-of-War-img-slider-4.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/Gods-of-War-img-slider-4.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-1.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-1.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/gods-of-war/gods-of-war01.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/gods-of-war/gods-of-war01.html</loc>
 		<lastmod>2026-10-29T19:31:14+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/Trailer_Gods-of-War-Thor-VS-Seth_tw02.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/Trailer_Gods-of-War-Thor-VS-Seth_tw02.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/Gods-of-War-img-slider-1.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/Gods-of-War-img-slider-1.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/Gods-of-War-img-slider-5.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/Gods-of-War-img-slider-5.webp</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/tiki-party-slot.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/tiki-party-slot.html</loc>
 		<lastmod>2026-10-25T00:49:52+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-25T004215.166.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-25T004215.166.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/5-dragons-slot.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/5-dragons-slot.html</loc>
 		<lastmod>2026-10-25T00:15:53+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-25T001016.464.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-25T001016.464.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/slot-img-slider-3-1.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/slot-img-slider-3-1.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/god-of-wealth.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/god-of-wealth.html</loc>
 		<lastmod>2026-10-22T23:40:41+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-22T233850.066.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-22T233850.066.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/thor-vs-set-slot.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/thor-vs-set-slot.html</loc>
 		<lastmod>2026-10-22T23:31:51+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-22T232414.782.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-2026-10-22T232414.782.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/slot-img-slider-5.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/slot-img-slider-5.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/crown-5pk.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/crown-5pk.html</loc>
 		<lastmod>2026-10-13T21:55:43+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-98.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-98.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/slot-img-slider-4.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/slot-img-slider-4.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/night-market-3.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/night-market-3.html</loc>
 		<lastmod>2026-10-11T22:14:10+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-97.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-97.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-96.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-96.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/top-tier-gaming-experience.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/top-tier-gaming-experience.html</loc>
 		<lastmod>2026-10-05T21:38:06+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-95.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-95.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/slot-img-slider-2.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/slot-img-slider-2.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/slot-img-slider-1-2.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/slot-img-slider-1-2.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-69.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-69.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/blockchain-baccarat.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/blockchain-baccarat.html</loc>
 		<lastmod>2026-10-05T21:17:57+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-93.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-93.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-94.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/10/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-94.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/slot-machine-frenzy.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/slot-machine-frenzy.html</loc>
 		<lastmod>2026-09-23T22:47:35+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-70.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-70.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/fortune-of-aztecs.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/fortune-of-aztecs.html</loc>
 		<lastmod>2026-09-23T22:34:06+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-68.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-68.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-69.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-69.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/pinball-town.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/pinball-town.html</loc>
 		<lastmod>2026-09-18T23:47:53+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-60.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-60.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-61.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-61.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/ocean-emperor-fishing.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/ocean-emperor-fishing.html</loc>
 		<lastmod>2026-09-18T23:20:21+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-57.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-57.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-58.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-58.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/bounty-hunter.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/bounty-hunter.html</loc>
 		<lastmod>2026-09-13T01:48:18+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-44.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-44.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E6%88%AA%E5%9C%96-2026-09-13-%E5%87%8C%E6%99%A81.30.07.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E6%88%AA%E5%9C%96-2026-09-13-%E5%87%8C%E6%99%A81.30.07.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/slot-terminology.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/slot-terminology.html</loc>
 		<lastmod>2026-09-13T01:32:09+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-43.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-43.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-41.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-41.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/dragon-legend.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/dragon-legend.html</loc>
 		<lastmod>2026-09-12T22:15:08+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-39.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-39.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E6%88%AA%E5%9C%96-2026-09-12-%E6%99%9A%E4%B8%8A10.12.34.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E6%88%AA%E5%9C%96-2026-09-12-%E6%99%9A%E4%B8%8A10.12.34.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/royal-elephant.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/royal-elephant.html</loc>
 		<lastmod>2026-09-07T13:44:39+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-38.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-38.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E6%88%AA%E5%9C%96-2026-09-06-%E6%99%9A%E4%B8%8A11.14.06.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E6%88%AA%E5%9C%96-2026-09-06-%E6%99%9A%E4%B8%8A11.14.06.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/power-of-thor2/thor-2-thunder-storm.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/power-of-thor2/thor-2-thunder-storm.html</loc>
 		<lastmod>2026-09-06T21:39:06+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-33.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-33.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-18.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-18.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/qrcode-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/mahjong-wins.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/mahjong-wins.html</loc>
 		<lastmod>2026-09-06T01:07:03+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-31.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-31.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/legend-of-lu-bu/legend-of-lu-bu.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/legend-of-lu-bu/legend-of-lu-bu.html</loc>
 		<lastmod>2026-09-06T00:59:25+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-30.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E5%B0%81%E9%9D%A2-30.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/power-of-thor/rsgthor01-guide.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/power-of-thor/rsgthor01-guide.html</loc>
 		<lastmod>2026-09-02T18:00:08+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/slot-PowerofThor-rsg-detail-banner-desktop-bg.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/slot-PowerofThor-rsg-detail-banner-desktop-bg.webp</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/power-of-thor2/rsgthor-guide.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/power-of-thor2/rsgthor-guide.html</loc>
 		<lastmod>2026-09-02T17:29:09+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/rsgthor-guide.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/rsgthor-guide.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/slot-thor2-rsg-detail-banner.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/09/slot-thor2-rsg-detail-banner.webp</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/legend-of-lu-bu/legend-of-lu-bu-review.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/legend-of-lu-bu/legend-of-lu-bu-review.html</loc>
 		<lastmod>2026-08-31T03:07:42+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/08/slot-LegendofLuBu-rsg-detail-banner-desktop-bg.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/08/slot-LegendofLuBu-rsg-detail-banner-desktop-bg.webp</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/08/slot-LegendofLuBu-rsg-detail-banner-desktop-bg.webp</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/08/slot-LegendofLuBu-rsg-detail-banner-desktop-bg.webp</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/legend-of-lu-bu/rsglubu01.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/legend-of-lu-bu/rsglubu01.html</loc>
 		<lastmod>2026-08-26T00:09:53+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/08/game-Legend-of-Lu-Bu_tw_buy.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/08/game-Legend-of-Lu-Bu_tw_buy.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lionserver123.github.io/rsg001/news/rsg-guaranteed-win.html</loc>
+		<loc>https://lionserver123.github.io/rsg002/news/rsg-guaranteed-win.html</loc>
 		<lastmod>2026-08-16T12:19:03+08:00</lastmod>
 		<image:image>
-			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/08/RSG-logo.png</image:loc>
+			<image:loc>https://lionserver123.github.io/rsg002/wp-content/uploads/2026/08/RSG-logo.png</image:loc>
 		</image:image>
 	</url>
 </urlset>
