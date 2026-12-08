@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://lionserver123.github.io/rsg001/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<sitemap>
+		<loc>https://lionserver123.github.io/rsg001/sitemap-post-type-post.xml</loc>
+	</sitemap>
+	<sitemap>
+		<loc>https://lionserver123.github.io/rsg001/sitemap-post-type-page.xml</loc>
+	</sitemap>
+	<sitemap>
+		<loc>https://lionserver123.github.io/rsg001/sitemap-post-type-article.xml</loc>
+	</sitemap>
+	<sitemap>
+		<loc>https://lionserver123.github.io/rsg001/sitemap-post-type-populargame.xml</loc>
+	</sitemap>
+	<sitemap>
+		<loc>https://lionserver123.github.io/rsg001/sitemap-taxonomy-category.xml</loc>
+	</sitemap>
+	<sitemap>
+		<loc>https://lionserver123.github.io/rsg001/sitemap-taxonomy-post_tag.xml</loc>
+	</sitemap>
+	<sitemap>
+		<loc>https://lionserver123.github.io/rsg001/sitemap-taxonomy-cate-populargame.xml</loc>
+	</sitemap>
+</sitemapindex>

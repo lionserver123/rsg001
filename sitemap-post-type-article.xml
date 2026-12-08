@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://lionserver123.github.io/rsg001/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+	<url>
+		<loc>https://lionserver123.github.io/rsg001/rsg-electronic-popular-games.html</loc>
+		<lastmod>2026-09-08T17:55:57+08:00</lastmod>
+		<image:image>
+			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/FortuneGems4_1080x1080_tw.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/09/game-Fortune-Gems-4_tw.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://lionserver123.github.io/rsg001/rsg-best-slot-brand.html</loc>
+		<lastmod>2026-08-29T22:29:53+08:00</lastmod>
+		<image:image>
+			<image:loc>https://lionserver123.github.io/rsg001/wp-content/uploads/2026/08/ocean_emperor_banner.webp</image:loc>
+		</image:image>
+	</url>
+</urlset>
