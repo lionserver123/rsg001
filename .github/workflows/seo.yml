@@ -22,6 +22,20 @@ on:
           - off
         default: safe
         required: true
+      render-experiment:
+        description: Bricks render experiment (manual testing only)
+        type: choice
+        options:
+          - preload
+          - reveal
+          - first-paint
+          - autoplay
+        default: preload
+        required: true
+      render-probe:
+        description: Record browser layout and visibility timeline
+        type: boolean
+        default: true
       deploy-pages:
         description: Deploy optimized website to GitHub Pages
         type: boolean
@@ -40,4 +54,6 @@ jobs:
       site-url: https://lionserver123.github.io/rsg001/
       image-mode: ${{ github.event_name == 'workflow_dispatch' && inputs.image-mode || 'safe' }}
       lcp-mode: ${{ github.event_name == 'workflow_dispatch' && inputs.lcp-mode || 'audit' }}
+      render-experiment: ${{ github.event_name == 'workflow_dispatch' && inputs.render-experiment || 'preload' }}
+      render-probe: ${{ github.event_name == 'workflow_dispatch' && inputs.render-probe == true }}
       deploy-pages: ${{ github.event_name == 'push' || inputs.deploy-pages == true }}
