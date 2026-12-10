@@ -11,7 +11,16 @@ on:
           - safe
           - balanced
           - aggressive
-        default: balanced
+        default: safe
+        required: true
+      lcp-mode:
+        description: LCP optimization mode
+        type: choice
+        options:
+          - audit
+          - safe
+          - off
+        default: safe
         required: true
       deploy-pages:
         description: Deploy optimized website to GitHub Pages
@@ -30,4 +39,5 @@ jobs:
     with:
       site-url: https://lionserver123.github.io/rsg001/
       image-mode: ${{ github.event_name == 'workflow_dispatch' && inputs.image-mode || 'safe' }}
+      lcp-mode: ${{ github.event_name == 'workflow_dispatch' && inputs.lcp-mode || 'audit' }}
       deploy-pages: ${{ github.event_name == 'push' || inputs.deploy-pages == true }}
